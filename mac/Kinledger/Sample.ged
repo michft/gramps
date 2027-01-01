@@ -1,0 +1,141 @@
+0 HEAD
+1 SOUR Kinledger
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Fictional demonstration family.
+0 @I1@ INDI
+1 NAME Edwin /Alder/
+1 SEX M
+1 BIRT
+2 DATE 1821
+2 PLAC Willowbrook
+1 FAMS @F1@
+1 FAMC @F5@
+0 @I2@ INDI
+1 NAME Iris /Vale/
+1 SEX F
+1 BIRT
+2 DATE 1825
+2 PLAC Willowbrook
+1 FAMS @F1@
+1 FAMC @F4@
+0 @I3@ INDI
+1 NAME Rosa /Flint/
+1 SEX F
+1 BIRT
+2 DATE 1852
+2 PLAC Willowbrook
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Louis /Alder/
+1 SEX M
+1 BIRT
+2 DATE 1849
+2 PLAC Willowbrook
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Violet /Alder/
+1 SEX F
+1 BIRT
+2 DATE 1853
+2 PLAC Willowbrook
+1 FAMC @F1@
+0 @I6@ INDI
+1 NAME Cora /Alder/
+1 SEX F
+1 BIRT
+2 DATE 1878
+2 PLAC Willowbrook
+1 FAMC @F2@
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Oliver /Reed/
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 PLAC Willowbrook
+1 FAMS @F3@
+0 @I8@ INDI
+1 NAME Felix /Vale/
+1 SEX M
+1 BIRT
+2 DATE 1799
+2 PLAC Willowbrook
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Clara /Briar/
+1 SEX F
+1 BIRT
+2 DATE 1801
+2 PLAC Willowbrook
+1 FAMS @F4@
+0 @I10@ INDI
+1 NAME Alma /Reed/
+1 SEX F
+1 BIRT
+2 DATE 1903
+2 PLAC Willowbrook
+1 FAMC @F3@
+0 @I11@ INDI
+1 NAME Leo /Reed/
+1 SEX M
+1 BIRT
+2 DATE 1905
+2 PLAC Willowbrook
+1 FAMC @F3@
+0 @I12@ INDI
+1 NAME John /Alder/
+1 SEX M
+1 BIRT
+2 DATE 1793
+2 PLAC Willowbrook
+1 FAMS @F5@
+0 @I13@ INDI
+1 NAME Dora /Glen/
+1 SEX F
+1 BIRT
+2 DATE 1797
+2 PLAC Willowbrook
+1 FAMS @F5@
+0 @I14@ INDI
+1 NAME Ada /Alder/
+1 SEX F
+1 BIRT
+2 DATE 1857
+2 PLAC Willowbrook
+1 FAMC @F1@
+0 @I15@ INDI
+1 NAME Mabel /Alder/
+1 SEX F
+1 BIRT
+2 DATE 1881
+2 PLAC Willowbrook
+1 FAMC @F2@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I4@
+1 CHIL @I5@
+1 CHIL @I14@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I3@
+1 CHIL @I6@
+1 CHIL @I15@
+0 @F3@ FAM
+1 HUSB @I7@
+1 WIFE @I6@
+1 CHIL @I10@
+1 CHIL @I11@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I2@
+0 @F5@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I1@
+0 TRLR
