@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Kinledger</string>
+<key>CFBundleDisplayName</key><string>Kinledger</string>
+<key>CFBundleExecutable</key><string>Kinledger</string>
+<key>CFBundleIdentifier</key><string>net.mich431.kinledger.dev</string>
+<key>CFBundleIconFile</key><string>gramps.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleShortVersionString</key><string>0.3</string>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+<key>CFBundleDocumentTypes</key><array>
+<dict>
+    <key>CFBundleTypeName</key><string>GEDCOM</string>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>LSHandlerRank</key><string>Alternate</string>
+    <key>LSItemContentTypes</key><array><string>local.gramps.native.gedcom</string></array>
+</dict>
+<dict>
+    <key>CFBundleTypeName</key><string>Personal Ancestral File</string>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>LSHandlerRank</key><string>Alternate</string>
+    <key>LSItemContentTypes</key><array><string>local.gramps.native.paf</string></array>
+</dict>
+<dict>
+    <key>CFBundleTypeName</key><string>Gramps XML</string>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>LSHandlerRank</key><string>Alternate</string>
+    <key>LSItemContentTypes</key><array><string>local.gramps.native.gramps</string></array>
+</dict>
+<dict>
+    <key>CFBundleTypeName</key><string>MyHeritage ZEDCOM</string>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>LSHandlerRank</key><string>Alternate</string>
+    <key>LSItemContentTypes</key><array><string>local.gramps.native.zedcom</string></array>
+</dict>
+</array>
+<key>UTImportedTypeDeclarations</key><array>
+<dict>
+    <key>UTTypeIdentifier</key><string>local.gramps.native.gedcom</string>
+    <key>UTTypeDescription</key><string>GEDCOM</string>
+    <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+    <key>UTTypeTagSpecification</key><dict>
+        <key>public.filename-extension</key><array><string>ged</string><string>gedcom</string></array>
+    </dict>
+</dict>
+<dict>
+    <key>UTTypeIdentifier</key><string>local.gramps.native.paf</string>
+    <key>UTTypeDescription</key><string>Personal Ancestral File</string>
+    <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+    <key>UTTypeTagSpecification</key><dict>
+        <key>public.filename-extension</key><array><string>paf</string></array>
+    </dict>
+</dict>
+<dict>
+    <key>UTTypeIdentifier</key><string>local.gramps.native.gramps</string>
+    <key>UTTypeDescription</key><string>Gramps XML</string>
+    <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+    <key>UTTypeTagSpecification</key><dict>
+        <key>public.filename-extension</key><array><string>gramps</string></array>
+    </dict>
+</dict>
+<dict>
+    <key>UTTypeIdentifier</key><string>local.gramps.native.zedcom</string>
+    <key>UTTypeDescription</key><string>MyHeritage ZEDCOM</string>
+    <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+    <key>UTTypeTagSpecification</key><dict>
+        <key>public.filename-extension</key><array><string>zed</string><string>uzed</string></array>
+    </dict>
+</dict>
+</array>
+</dict></plist>

@@ -27,6 +27,8 @@ ehthumbs.db
 
 # IDE
 .idea/
+xcuserdata/
+DerivedData/
 
 # Glade temp files
 *~
